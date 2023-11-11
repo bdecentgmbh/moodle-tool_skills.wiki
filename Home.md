@@ -172,7 +172,9 @@ Please upload an image that represents the level of skill. This will be used for
 
 # Course settings
 
-You can edit and override the skill features such as Status, Upon course completion, and Points options for the specific course.
+To access the skills list and assign them to a course, utilize the "Manage Skills" link found in the secondary navigation of the course. Within this interface, you have the option to grant a precise number of points or set the points required to reach a specific skill level.
+
+Simply employ the "Edit" icon in the table to activate the skill for the course and configure the settings for "Upon Course Completion" and "Points."
 
 1. **Status:**
 
