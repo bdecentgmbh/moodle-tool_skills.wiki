@@ -63,7 +63,7 @@ Upon course completion, users earn points and acquire skills based on the establ
    Manage skills to create a new skill and edit existing skills.
 
 
-2. **Filter:** The "Filter" option is used to filter the list of skills within the category lists.
+**Filter:** The "Filter" option is used to filter the list of skills within the category lists.
 
 ### Active Skills:
 
